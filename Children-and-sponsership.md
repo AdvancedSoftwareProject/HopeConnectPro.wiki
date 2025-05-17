@@ -38,7 +38,7 @@ The Orphan (Child) Table stores comprehensive information about each child in th
 * Profile images must follow privacy and security guidelines
 
 ## API Endpoints 📘
-##  Create Orphan : 
+##  Create Orphan  
 Route: POST /orphans
 
 
@@ -203,4 +203,6 @@ The Sponsorship table manages the financial relationship between sponsors and or
 * Volunteers can interact with orphans
 * Service requests may target specific orphans
 
+ # Summary 💡
 
+The Child (Orphan) and Sponsorship tables are fundamental components of our orphanage management system, providing the infrastructure for our child sponsorship program. These tables work together to create and maintain the vital connection between donors and children in need.
