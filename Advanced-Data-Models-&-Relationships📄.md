@@ -2,7 +2,7 @@
 **#overview **
 This section provides an overview of key functional models in the system that handle user interaction, communication, reporting, and alerts. These models help enable advanced features like messaging between users, generating detailed reports for orphanages, and sending emergency email notifications.
 
-# ✉️ Messaging System
+# Messaging System ✉️
 
 Our messaging system enables seamless and secure communication between users on the platform.
 
@@ -17,7 +17,7 @@ Our messaging system enables seamless and secure communication between users on 
 This messaging feature enhances user interaction and collaboration within the platform by providing reliable and easy-to-use communication tools.
 
 
-# 📊 Reporting System
+#Reporting System 📊 
 
 Our reporting system provides comprehensive financial and descriptive summaries to track the performance and income sources of charitable entities (e.g., orphanages).
 
@@ -30,7 +30,7 @@ Our reporting system provides comprehensive financial and descriptive summaries 
 
 This model significantly improves financial and administrative documentation, strengthening trust with stakeholders and donors.
 
-### 📢 **Notification System**
+### **Notification System**📢
 
 The `email_notifications` model powers the system’s ability to send **automated email alerts**, mainly in urgent or critical situations such as **emergency campaigns**.
 
