@@ -26,6 +26,7 @@ When a donor submits a review with text (`review_content`), the system calls:
 
 ```javascript
 const result = await analyzeFeedback(review_content);
+```
 
 This triggers the Google Cloud Natural Language API, which returns:
 ```json
