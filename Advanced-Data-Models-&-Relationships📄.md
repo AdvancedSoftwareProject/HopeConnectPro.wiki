@@ -44,10 +44,19 @@ Each email notification is stored in a dedicated table, helping admins audit who
 
 This model strengthens the platform’s responsiveness, especially in high-priority scenarios where users need to be informed immediately.
 
-* This image shows a sample generated PDF report that includes financial charts and detailed orphanage information.
-https://drive.google.com/file/d/1CVYkqV0REgPtEKIhqq8CwgV0d4iTHm8j/view?usp=sharing
+* This image shows a sample generated PDF report that includes financial charts and detailed orphanage information.  
+[Sample PDF Report](https://drive.google.com/file/d/1CVYkqV0REgPtEKIhqq8CwgV0d4iTHm8j/view?usp=sharing)
 
-* A snapshot of the automated email notification sent to users during emergency campaigns.
-https://drive.google.com/file/d/1EvUAAOEUMs_WOOtMyaN_yL5fDuvZsZOD/view?usp=sharing
+* A snapshot of the automated email notification sent to users during emergency campaigns.  
+[Email Notification Example](https://drive.google.com/file/d/1EvUAAOEUMs_WOOtMyaN_yL5fDuvZsZOD/view?usp=sharing)
+
+
+
+## Summary
+
+This documentation outlined the core systems that enhance user interaction, operational transparency, and communication effectiveness within our platform. The **Messaging System** enables users to communicate smoothly and keep track of conversations, fostering collaboration. The **Reporting System** provides detailed financial insights that support accountability and decision-making for charitable organizations. Finally, the **Notification System** ensures timely and reliable communication of urgent updates, particularly during emergency situations.
+
+Together, these systems create a cohesive and robust environment that supports both users and administrators in achieving the platform’s mission efficiently and transparently.
+
 
 
