@@ -68,6 +68,20 @@ POST /donations
   "transactionId": "PAY123456ABC"
 }
 ```
+## 📥 Example Response
+
+```json
+{
+  "id": 25,
+  "userId": 15,
+  "orphanageId": 3,
+  "amount": 100,
+  "status": "Pending",
+  "trackingStatus": "Pending",
+  "createdAt": "2025-05-18T12:33:44.000Z"
+}
+```
+
 ## ✅ Key Features
 
 *  Tracks regular donations and urgent donations with status updates.
