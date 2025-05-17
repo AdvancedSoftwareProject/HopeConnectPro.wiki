@@ -1,7 +1,8 @@
 # **Overview**
 In this system, users are divided into specific roles, each with distinct responsibilities and permissions to ensure smooth operation and secure access. The roles help organize users according to their functions and define what actions they are authorized to perform.
 
-Defined Roles:
+## **Defined Roles:**
+
 **Owner:**
 The highest-level role with full control over the system. The Owner manages overall platform settings, users, organizations, and has the authority to assign or change roles.
 
