@@ -55,19 +55,28 @@ Example :
 
 ![Screenshot 2025-05-17 234804](https://github.com/user-attachments/assets/d8a5589a-df70-4978-bf6c-ab672d216f9d)
 
+
+
 Response :
+
 
 * Success (201 Created): 
 
+
 ![Screenshot 2025-05-17 235311](https://github.com/user-attachments/assets/283f37e0-b478-4f89-b6d6-49baf58ed965)
+
 
 * Error (400 Bad Request):
 
+
 ![Screenshot 2025-05-17 235503](https://github.com/user-attachments/assets/84063bc5-6fb2-4815-a6cb-ee576263caf9)
+
 
 * Error (500 Internal Server Error):
 
+
 ![Screenshot 2025-05-17 235554](https://github.com/user-attachments/assets/bd5940ad-27ba-4abd-b29f-09d9fb9fc678)
+
 
 
 # Sponsorship 🤝
