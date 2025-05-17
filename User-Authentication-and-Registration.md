@@ -20,14 +20,14 @@ Users who assist organizations by participating in events, helping with campaign
 
 # **Registration Process**
 
-## General Flow 🔄  
+## General Flow 
 - **Receive User Data**: The system accepts registration details such as name, email, password, phone, role, status, profile picture, address, and optionally, an organization association.  
 - **Check for Existing User**: The system verifies if the email is already registered.  
 - **Hash Password** 🔐: The password is securely hashed using `bcrypt`.  
 - **Create User**: A new user entry is added to the database with the hashed password and other details.  
 - **Response** ✅: The API returns success with user details except the password.
 
-## Role-specific Notes 🧩  
+## Role-specific Notes  
 - **Owner/Admin**: Typically created by an existing admin or system process.  
 - **Organization**: When registering as an organization user, `organization_id` links them to their organization.  
 - **Donor/Volunteer**: Regular users with permissions limited to their role.
