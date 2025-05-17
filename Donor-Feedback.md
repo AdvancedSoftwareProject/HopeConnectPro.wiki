@@ -28,6 +28,7 @@ When a donor submits a review with text (`review_content`), the system calls:
 const result = await analyzeFeedback(review_content);
 
 This triggers the Google Cloud Natural Language API, which returns:
+```json
 
 {
   "score": 0.8,
@@ -35,9 +36,11 @@ This triggers the Google Cloud Natural Language API, which returns:
   "sentiment": "Positive",
   "entities": ["organization", "support"]
 }
+```
 
 **Example Request**
 POST /api/donor-feedback
+```json
 
 {
   "donor_id": 12,
@@ -45,6 +48,8 @@ POST /api/donor-feedback
   "rating": 5,
   "review_content": "The organization was very helpful and transparent."
 }
+```
+
 **Response**
 ```json
 {
