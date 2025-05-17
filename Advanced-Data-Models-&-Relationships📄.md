@@ -17,7 +17,7 @@ Our messaging system enables seamless and secure communication between users on 
 This messaging feature enhances user interaction and collaboration within the platform by providing reliable and easy-to-use communication tools.
 
 
-# #Reporting System 📊 
+# Reporting System 📊 
 
 Our reporting system provides comprehensive financial and descriptive summaries to track the performance and income sources of charitable entities (e.g., orphanages).
 
