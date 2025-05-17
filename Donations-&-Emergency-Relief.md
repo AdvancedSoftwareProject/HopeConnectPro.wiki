@@ -1,4 +1,5 @@
 # 💰 Donations & Emergency Campaigns
+##  Purpose
 
 This module handles normal and emergency donation processes. It allows users to donate money to orphanages, sponsor emergency campaigns, and monitor the status of each donation.
 
