@@ -282,21 +282,7 @@ Response:
 * User must have the "canCreateSponsorship" permission (checkPermission middleware)
 
 
-# Integration with Other System Components 🔗
-1- Orphanage Management:
-* Orphan records are linked to orphanages
-* Orphanage staff can manage their orphans
-2- User Management:
-* Sponsors are users in the system
-* User roles determine permissions
-3- Donation System:
-* Sponsorships are a type of recurring donation
-* Donation receipts include sponsorship information
-4- Communication System:
-* Sponsors receive updates about their sponsored children
-5- Volunteer Coordination:
-* Volunteers can interact with orphans
-* Service requests may target specific orphans
+
 
 
  # Summary 💡
