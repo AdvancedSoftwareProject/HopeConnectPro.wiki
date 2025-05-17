@@ -5,6 +5,20 @@ The child (orphan) and sponsorship tables form the core of the orphanage managem
 # Purpose and Importance 📌
 The Child and Sponsorship tables serve a critical purpose in our organization's mission to support orphaned children. These database structures are far more than simple data repositories—they are the technical foundation that enables our entire sponsorship program to function effectively.
 
+
+# Workflows 🔄 
+
+* Creating an Orphan: Check orphanage capacity, gather information, create record
+* Sponsoring an Orphan: Find available orphan, verify payment capability, create sponsorship
+* Ending a Sponsorship: Update record with end date, change status to completed
+
+
+# Security and Permissions 🔒 
+* Role-based access control with granular permissions
+* Authentication required for all endpoints
+* Specific permissions for different operations (view, create, update, delete)
+
+
 # Orphan (Child)🧒
 
 ##  Purpose 🎯
