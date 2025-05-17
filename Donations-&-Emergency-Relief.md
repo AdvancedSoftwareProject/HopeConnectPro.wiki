@@ -4,7 +4,7 @@
 This module handles normal and emergency donation processes. It allows users to donate money to orphanages, sponsor emergency campaigns, and monitor the status of each donation.
 
 
-##  Table Structures
+## 🧩 Table Structures
 ### 1. `donations`
 
 Stores standard donations made to orphanages.
@@ -40,7 +40,7 @@ Tracks individual donations linked to emergency campaigns.
 > Permissions are enforced using middleware: `verifyToken` + `checkPermission`.
 
 
-##  API Endpoints
+## 🌐 API Endpoints
 
 ### Donations
 ![Screenshot 2025-05-18 015129](https://github.com/user-attachments/assets/bc3c39a8-653d-4547-820d-a07521417ab8)
