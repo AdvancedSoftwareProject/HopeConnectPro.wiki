@@ -2,7 +2,6 @@
 
 This module handles normal and emergency donation processes. It allows users to donate money to orphanages, sponsor emergency campaigns, and monitor the status of each donation.
 
----
 
 ##  Table Structures
 
@@ -11,8 +10,6 @@ This module handles normal and emergency donation processes. It allows users to 
 Stores standard donations made to orphanages.
 ![Screenshot 2025-05-18 014919](https://github.com/user-attachments/assets/ce70996f-5fe8-4146-816e-84a253a0f8c2)
 
-
----
 
 ### 2. `emergency_campaigns`
 
@@ -26,24 +23,21 @@ Tracks individual donations linked to emergency campaigns.
 ![Screenshot 2025-05-18 014728](https://github.com/user-attachments/assets/b6b3d45f-e3d3-41cd-b156-7c489d98156d)
 
 
----
 
 ## 🔄 Relationships
 
-- A `donation` belongs to a `user` and optionally to an `orphanage`.
-- An `emergency_donation` belongs to both a `user` and an `emergency_campaign`.
-- One campaign can have many emergency donations.
+* A `donation` belongs to a `user` and optionally to an `orphanage`.
+ * An `emergency_donation` belongs to both a `user` and an `emergency_campaign`.
+*  One campaign can have many emergency donations.
 
----
 
 ## 🔐 Role-Based Permissions
 ![Screenshot 2025-05-18 015056](https://github.com/user-attachments/assets/62f21c53-9451-455f-a393-655c50ee9870)
 
 > Permissions are enforced using middleware: `verifyToken` + `checkPermission`.
 
----
 
-## 🌐 API Endpoints
+##  API Endpoints
 
 ### Donations
 ![Screenshot 2025-05-18 015129](https://github.com/user-attachments/assets/bc3c39a8-653d-4547-820d-a07521417ab8)
@@ -55,9 +49,8 @@ Tracks individual donations linked to emergency campaigns.
 ### Emergency Donations
 ![Screenshot 2025-05-18 015236](https://github.com/user-attachments/assets/7b17733a-2319-43ca-9202-e25c5d9dd483)
 
----
 
-## 📌 Example: Standard Donation Request
+##  Example: Standard Donation Request
 
 ```json
 POST /donations
@@ -73,3 +66,4 @@ POST /donations
   "usageDetails": "To buy books for 3 children",
   "transactionId": "PAY123456ABC"
 }
+```
