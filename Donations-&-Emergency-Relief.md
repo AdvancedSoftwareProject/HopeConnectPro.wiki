@@ -47,15 +47,15 @@
 <h4>Business Rules:</h4>
 <ul>
 <li>
-<p>If donationType is "Money", it may require payment verification</p>
+<p>If donationType is "Money", payment validation might be needed</p>
 </li>
 <li>
-<p>Donations default to <code inline="">Pending</code> until processed</p>
+<p> Donations are defaulted to <code inline="">Pending</code>  until processing</p>
 </li>
 </ul>
 <hr>
 <h3>2. <code inline="">emergency_campaigns</code></h3>
-<p>Defines emergency campaigns users can donate to.</p>
+<p>Proclaims emergency campaigns that can be donated to by users.</p>
 <p><img src="https://github.com/user-attachments/assets/f20b42bc-a07e-4c75-aab8-b3904335e161" alt="emergency_campaigns"></p>
 <h4>Fields Description:</h4>
 <ul>
@@ -90,10 +90,10 @@
 <h4>Business Rules:</h4>
 <ul>
 <li>
-<p>Admins control creation and deletion of campaigns</p>
+<p>Admins create and remove campaigns</p>
 </li>
 <li>
-<p>A campaign cannot be edited if marked as Completed or Expired</p>
+<p>Editing a campaign is not allowed when it is in Completed or Expired status</p>
 </li>
 </ul>
 <hr>
