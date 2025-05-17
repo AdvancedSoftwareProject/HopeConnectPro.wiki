@@ -6,7 +6,7 @@ The User Profile page allows users to view and update their personal information
 # **Key Features 🧑**
 
 ## 1. View User Information 👀  
-_ Display user details:_
+> Display user details:
 - Full Name: Displays the user’s registered full name in the system.
 
 - Email Address: Shows the primary email associated with the user’s account.
