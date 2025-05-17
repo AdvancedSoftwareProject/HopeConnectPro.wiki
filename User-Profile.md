@@ -1,5 +1,5 @@
 
-# **Overview  **
+# **Overview **
 
 The User Profile page allows users to view and update their personal information securely. It supports essential account management features including password reset and profile picture upload.
 
