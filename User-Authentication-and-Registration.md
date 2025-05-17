@@ -51,18 +51,21 @@ Managing users (view, update, delete).
 * Messaging and report generation.
 * Admin role has full access; other roles have limited permissions based on their responsibilities.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Permission | Donor | Volunteer | Admin | Organization | Owner
--- | -- | -- | -- | -- | --
-Can update user | ✔️ | ✔️ | ✔️ | ✔️ | ✔️
-Can delete user | ❌ | ❌ | ✔️ | ❌ | ✔️
-Can create donation | ✔️ | ❌ | ✔️ | ✔️ | ✔️
-Can view orphanage details | ✔️ | ✔️ | ✔️ | ✔️ | ✔️
-Can create organization | ❌ | ❌ | ✔️ | ❌ | ✔️
-... | ... | ... | ... | ... | ...
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+## **Role-Based Permissions Table**
+| Permission                     | Donor | Volunteer | Admin | Organization | Owner |
+|-------------------------------|:-----:|:---------:|:-----:|:------------:|:-----:|
+| Can update user               | ✔️    | ✔️        | ✔️    | ✔️           | ✔️    |
+| Can delete user               | ❌    | ❌        | ✔️    | ❌           | ✔️    |
+| Can create donation           | ✔️    | ❌        | ✔️    | ✔️           | ✔️    |
+| Can view orphanage details    | ✔️    | ✔️        | ✔️    | ✔️           | ✔️    |
+| Can create organization       | ❌    | ❌        | ✔️    | ❌           | ✔️    |
+| Can manage volunteers         | ❌    | ❌        | ✔️    | ✔️           | ✔️    |
+| Can generate reports          | ❌    | ❌        | ✔️    | ✔️           | ✔️    |
+| Can manage sponsorships       | ❌    | ❌        | ✔️    | ✔️           | ✔️    |
+| Can handle emergency cases    | ❌    | ❌        | ✔️    | ✔️           | ✔️    |
+| Can manage deliveries         | ❌    | ❌        | ✔️    | ✔️           | ✔️    |
+| Can send messages             | ❌    | ❌        | ✔️    | ✔️           | ✔️    |
+| ...                           | ...   | ...       | ...   | ...          | ...   |
+
+
