@@ -6,7 +6,7 @@ This section provides an overview of key functional models in the system that ha
 
 Our messaging system enables seamless and secure communication between users on the platform.
 
-## **Key Features:**
+## **Key Features 🔑**
 
 - Allows users to send direct messages to other users by specifying the recipient and message content.
 - Automatically tracks the sender based on the logged-in user and timestamps each message.
@@ -21,7 +21,7 @@ This messaging feature enhances user interaction and collaboration within the pl
 
 Our reporting system provides comprehensive financial and descriptive summaries to track the performance and income sources of charitable entities (e.g., orphanages).
 
-## **Key Benefits:**
+## **Key Benefits 🔑**
 
 - Enables orphanages or administrators to generate periodic reports detailing income sources such as donations, sponsorships, partnerships, and emergency campaigns.
 - Generates downloadable PDF reports with detailed data, including visual charts illustrating the breakdown of income and expenses.
