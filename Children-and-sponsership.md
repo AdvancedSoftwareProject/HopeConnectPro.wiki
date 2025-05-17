@@ -203,6 +203,85 @@ The Sponsorship table manages the financial relationship between sponsors and or
 * Volunteers can interact with orphans
 * Service requests may target specific orphans
 
+
+## API Endpoints 📘
+##  Create SponserShip 
+
+Route: POST /sponsorships
+
+Purpose 💰
+Allows authorized users to create a new sponsorship relationship between a sponsor (user) and an orphan, establishing a financial commitment to support the child.
+
+Request Parameters:
+* startDate: Date when the sponsorship begins in YYYY-MM-DD format (required)
+* orphanId: ID of the orphan to be sponsored (required)
+* userId: ID of the user who will be the sponsor (required)
+* amount: Monthly sponsorship amount in USD 
+* endDate: Optional end date for the sponsorship in YYYY-MM-DD format (optional) 
+
+
+Example: 
+
+
+![Screenshot 2025-05-18 001752](https://github.com/user-attachments/assets/aa2f5be8-97a2-4b37-9329-442c5f1ad671)
+
+
+
+Response:
+
+
+
+* Success (201 Created):
+
+
+![Screenshot 2025-05-18 001829](https://github.com/user-attachments/assets/62ba2c3b-1e58-44d4-bebf-996d2e249771)
+
+
+
+
+* Error (400 Bad Request) - Orphan Already Sponsored:
+
+
+
+
+![Screenshot 2025-05-18 001911](https://github.com/user-attachments/assets/18cfe740-569b-40f9-aaba-27e0eff42f17)
+
+
+
+
+* Error (400 Bad Request) - Invalid Data:
+
+
+
+![Screenshot 2025-05-18 001957](https://github.com/user-attachments/assets/c2a0cb92-140a-4469-8999-9baf62aef0a9)
+
+
+
+
+
+* Error (404 Not Found):
+
+
+![Screenshot 2025-05-18 002034](https://github.com/user-attachments/assets/f50f83b5-9730-4b52-af61-574bc5196ee9)
+
+
+
+* Error (500 Internal Server Error):
+
+
+
+
+![Screenshot 2025-05-18 002104](https://github.com/user-attachments/assets/21bea266-e69e-4e13-90ba-06f2a3f2e0e3)
+
+
+
+
+
+🎯 Required Permissions 🎯 :
+* User must be authenticated (verifyToken middleware)
+* User must have the "canCreateSponsorship" permission (checkPermission middleware)
+
+
  # Summary 💡
 
 The Child (Orphan) and Sponsorship tables are fundamental components of our orphanage management system, providing the infrastructure for our child sponsorship program. These tables work together to create and maintain the vital connection between donors and children in need.
