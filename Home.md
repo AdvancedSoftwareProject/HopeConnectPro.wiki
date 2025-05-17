@@ -39,3 +39,19 @@ HopeConnect provides a centralized platform for managing donations, sponsorships
 * Easy Payment with Stripe : we used it to enable secure processing of donations and sponsorship payment.The system verifies transaction status, validates payment amounts, and creates payment intents for new transactions, providing a reliable payment infrastructure for all financial transactions in your application.
 * SMTP Email Sending API: This API is used to send emails from the platform. It enables communication with users, such as sending notifications, rental confirmations, and updates about their transactions.
 * Sentiment Analysis API : The Sentiment Analysis API integration leverages Google Cloud Natural Language API to analyze donor feedback and extract valuable insights. 
+
+## Project Archetecture 🏗️🧱 
+The HopeConnect project follows a modular architecture, ensuring scalability and maintainability. The main components include:
+Backend: Developed using Node.js, the backend implements the MVC (Model-View-Controller) architecture to efficiently manage application data and business logic.
+Database: MySQL serves as the primary database for the Orphanage Management System, providing a reliable and scalable solution for managing orphanage records, user profiles, donations, sponsorships, and volunteer activities. The database is structured with well-defined relationships between entities using Sequelize ORM, enabling efficient data retrieval and maintaining data integrity across the system's comprehensive tracking of financial transactions, service requests, and resource distribution.
+External APIs: Integration with external APIs enhances functionality, including the Geocoding API for converting addresses into geographical coordinates, the Routing API for route optimization, and the SMTP Email Sending API for handling email communications.
+
+## Why Nodejs 🤷‍♀️ ? 
+Node.js was chosen as the backend technology for the HopeConnect System because it efficiently handles concurrent requests, ensuring that donation processing, volunteer matching, and resource distribution are managed in real-time. Built on the V8 JavaScript engine, Node.js delivers high-performance execution critical for generating PDF reports, processing financial transactions, and analyzing donation patterns. The system leverages Node.js's event-driven architecture to implement real-time notifications for donation confirmations, emergency campaigns, and delivery tracking updates.
+
+Additionally, Node.js's scalability supports the system's growth as more orphanages, donors, and volunteers join the platform, while its active community provides valuable resources for implementing security best practices, optimizing performance, and solving complex implementation challenges. This technology choice has proven ideal for building a comprehensive management system that connects multiple stakeholders while maintaining responsive performance and reliable data processing.
+
+## File Structure 📁🗂️
+![Screenshot 2025-05-17 222209](https://github.com/user-attachments/assets/9cbf1991-7d7a-41e8-956d-b1e56c1e4845)
+
+
