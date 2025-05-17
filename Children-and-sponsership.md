@@ -85,6 +85,78 @@ Response :
 
 
 
+🎯 Required Permissions 🎯:
+* User must be authenticated (verifyToken middleware)
+* User must have the "canCreateOrphan" permission (checkPermission middleware)
+
+
+
+# Update Orphan information 
+Route: PUT /orphans/:id
+
+
+Purpose ✏️
+Allows authorized users to update an existing orphan's information by providing the orphan's ID and the fields that need to be modified.
+
+
+
+Path Parameters:
+id: The unique identifier of the orphan to update
+
+
+Request Parameters:
+* full_name: Full name of the orphan (optional)
+* date_of_birth: Date of birth in YYYY-MM-DD format (optional)
+* gender: Gender of the orphan, must be either 'Male' or 'Female' (optional)
+* orphanage_id: ID of the orphanage where the child resides (optional)
+* education_status: Information about the child's education (optional)
+* health_condition: Information about the child's health (optional)
+* update_content: Latest updates about the child (optional)
+* image_url: URL to the child's profile picture (optional)
+
+
+Example : 
+
+
+![Screenshot 2025-05-18 000317](https://github.com/user-attachments/assets/0c5d0f6d-142c-4d9c-b31a-27e1995964f4)
+
+
+
+* Success (200 OK):
+
+
+![Screenshot 2025-05-18 000408](https://github.com/user-attachments/assets/26642c40-02dd-451c-a8a5-21f6a1a2c0a5)
+
+
+
+* Error (404 Not Found):
+
+
+![Screenshot 2025-05-18 000456](https://github.com/user-attachments/assets/d8543eb1-87a7-4b0e-b237-a44f5871199e)
+
+
+
+
+* Error (400 Bad Request):
+
+
+![Screenshot 2025-05-18 000456](https://github.com/user-attachments/assets/7876ae07-e3c2-413c-980c-9510e4e7744f)
+
+
+
+* Error (500 Internal Server Error):
+
+
+
+![Screenshot 2025-05-18 000612](https://github.com/user-attachments/assets/1e0d1b5e-9560-48c6-bd60-9a475a67763c)
+
+
+
+
+ 🎯  Required Permissions  🎯:
+* User must be authenticated (verifyToken middleware)
+* User must have the "canUpdateOrphan" permission (checkPermission middleware)
+
 # Sponsorship 🤝
 
 ##  Purpose 🎯
