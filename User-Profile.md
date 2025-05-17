@@ -6,12 +6,23 @@ The User Profile page allows users to view and update their personal information
 # **Key Features 🧑**
 
 ## 1. View User Information 👀  
-- Display user details:
-  - Full Name  
-  - Email  
-  - Phone Number  
-  - Profile Picture (Avatar)  
-  - Last Login Date  
+** Display user details:**
+- Full Name: Displays the user’s registered full name in the system.
+
+- Email Address: Shows the primary email associated with the user’s account.
+
+- Phone Number: Displays the user’s contact number, if provided.
+
+- Address: Shows the user’s physical address, if available, to facilitate communication or services.
+
+- Profile Picture: Displays the user’s uploaded profile photo or a default image if none is set.
+
+- Role: Indicates the user’s role within the system (e.g., Donor, Volunteer, Admin, Organization, Owner).
+
+- Status: Shows the current status of the user’s account (Active, Inactive, Suspended), controlling access and usage.
+
+- Last Login: Displays the date and time of the user’s last login, helping monitor account activity.
+
 
 ## 2. Update User Information✏️  
 - Allow users to update:
