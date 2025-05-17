@@ -40,8 +40,14 @@ The Orphan (Child) Table stores comprehensive information about each child in th
 ## API Endpoints 📘
 ##  Create Orphan : 
 Route: POST /orphans
+
+
 Purpose 📤 : Allows authorized users to create a new orphan record in the system by providing the required personal information and optional details.
+
+
 Request Parameters:
+
+
 * full_name: Full name of the orphan (required)
 * date_of_birth: Date of birth in YYYY-MM-DD format (required)
 * gender: Gender of the orphan, must be either 'Male' or 'Female' (required)
