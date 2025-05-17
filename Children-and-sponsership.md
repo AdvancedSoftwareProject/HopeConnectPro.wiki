@@ -37,6 +37,29 @@ The Orphan (Child) Table stores comprehensive information about each child in th
 * Education and health information should be updated regularly
 * Profile images must follow privacy and security guidelines
 
+## API Endpoints 📘
+* Create Orphan : 
+Route: POST /orphans
+Purpose 📤 : Allows authorized users to create a new orphan record in the system by providing the required personal information and optional details.
+Request Parameters:
+* full_name: Full name of the orphan (required)
+* date_of_birth: Date of birth in YYYY-MM-DD format (required)
+* gender: Gender of the orphan, must be either 'Male' or 'Female' (required)
+* orphanage_id: ID of the orphanage where the child resides (optional)
+* education_status: Information about the child's education (optional)
+* health_condition: Information about the child's health (optional)
+* update_content: Latest updates about the child (optional)
+* image_url: URL to the child's profile picture (optional)
+
+Example : 
+![Screenshot 2025-05-17 234804](https://github.com/user-attachments/assets/d8a5589a-df70-4978-bf6c-ab672d216f9d)
+Response :
+* Success (201 Created): 
+![Screenshot 2025-05-17 235311](https://github.com/user-attachments/assets/283f37e0-b478-4f89-b6d6-49baf58ed965)**
+* Error (400 Bad Request):
+![Screenshot 2025-05-17 235503](https://github.com/user-attachments/assets/84063bc5-6fb2-4815-a6cb-ee576263caf9)
+* Error (500 Internal Server Error):
+![Screenshot 2025-05-17 235554](https://github.com/user-attachments/assets/bd5940ad-27ba-4abd-b29f-09d9fb9fc678)
 
 
 # Sponsorship 🤝
@@ -68,3 +91,21 @@ The Sponsorship table manages the financial relationship between sponsors and or
 * An orphan can only have one active sponsorship at a time
 * When a sponsorship ends, the endDate is set and status changes to 'Completed'
 * Sponsorship status transitions: Active → Completed or Active → Cancelled
+
+# Integration with Other System Components 🔗
+1- Orphanage Management:
+* Orphan records are linked to orphanages
+* Orphanage staff can manage their orphans
+2- User Management:
+* Sponsors are users in the system
+* User roles determine permissions
+3- Donation System:
+* Sponsorships are a type of recurring donation
+* Donation receipts include sponsorship information
+4- Communication System:
+* Sponsors receive updates about their sponsored children
+5- Volunteer Coordination:
+* Volunteers can interact with orphans
+* Service requests may target specific orphans
+
+
