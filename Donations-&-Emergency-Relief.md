@@ -135,6 +135,19 @@ POST /donations
   "transactionId": "PAY123456ABC"
 }
 ```
+## 📤 Example Response
+
+```json
+
+{
+ 
+  "id": 25,
+  "userId": 15,
+  "amount": 100,
+  "status": "Pending"
+ 
+}
+```
 ## ✅ Key Features
 * Maps regular and emergency donations
 * Tracks the status of payment for cash donations
