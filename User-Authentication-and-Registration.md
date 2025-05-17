@@ -4,18 +4,26 @@ In this system, users are divided into specific roles, each with distinct respon
 # **Defined Roles:**
 
  **Owner:**
+
 The highest-level role with full control over the system. The Owner manages overall platform settings, users, organizations, and has the authority to assign or change roles.
 
  **Admin:**
+
+
 Responsible for managing users, approving registrations, overseeing donations and campaigns, and maintaining general system health. Admins have broad permissions but are under the Owner’s supervision.
 
  **Organization:**
+
 Represents institutions or groups such as orphanages or charities. Organization users manage their specific profiles, track donations, and coordinate volunteers and campaigns related to their entity.
 
 **Donor:**
+
 Individuals who contribute donations. Donors can view donation histories, make donations, and update their profiles.
 
  **Volunteer:**
+```
+***
+```
 Users who assist organizations by participating in events, helping with campaigns, and supporting orphanages. Volunteers can view assignments and update their availability.
 
 
