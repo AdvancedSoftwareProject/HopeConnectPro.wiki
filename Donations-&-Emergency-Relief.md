@@ -1,8 +1,7 @@
 # 💰 Donations & Emergency Relief
 
 # 📌 Purpose
-This module handles both routine donations to orphanages and emergency campaigns on the basis of exigent needs. It enables users to contribute, track donation status, and make routine or ad-hoc relief campaign contributions. With role-based access control integrated, payment validation through automation, and campaign progress analysis, it forms an essential support for the platform's donation framework.****
----
+This module handles both routine donations to orphanages and emergency campaigns on the basis of exigent needs. It enables users to contribute, track donation status, and make routine or ad-hoc relief campaign contributions. With role-based access control integrated, payment validation through automation, and campaign progress analysis, it forms an essential support for the platform's donation framework.
 
 ## 🧩 Table Structures
 
