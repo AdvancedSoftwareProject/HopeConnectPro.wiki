@@ -1,5 +1,0 @@
-- [Home](Home)
-- [Advanced Data Models & Relationships](Advanced-Data-Models-&-Relationships)
-- [User Authentication and Registration](User-Authentication-and-Registration)
-- [Children and Sponsorship](Children-and-Sponsorship)
-- [User Profile](User-Profile)
