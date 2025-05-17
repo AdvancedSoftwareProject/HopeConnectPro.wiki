@@ -12,7 +12,7 @@ The `donor feedback` module allows donors to rate and review organizations once 
 *  All feedback is saved in the `donor_feedback` table.
 
 ** Role-Based Permissions**
-![Screenshot 2025-05-17 232421](https://github.com/user-attachments/assets/02d44caa-ee5a-4652-ae92-f4507bbf0659)
+![Screenshot 2025-05-18 012338](https://github.com/user-attachments/assets/3c5583b6-0639-4710-8d57-2c5e0c7d8b1f)
 
 **Permissions are enforced via middleware:** `verifyToken` + `checkPermission`.
 
@@ -55,12 +55,22 @@ POST /api/donor-feedback
 ```json
 {
   "message": "Feedback created successfully",
-  "feedback": { /* saved feedback */ },
+  "feedback": {
+    "id": 7,
+    "donor_id": 12,
+    "organization_id": 5,
+    "rating": 5,
+    "review_content": "The organization was very helpful and transparent.",
+    "created_at": "2025-05-12T17:12:55.000Z"
+  },
   "analysis": {
     "score": 0.9,
-    "sentiment": "Positive"
+    "magnitude": 1.3,
+    "sentiment": "Positive",
+    "entities": ["organization", "transparent"]
   }
 }
+
 ```
 
 **Benefits**
