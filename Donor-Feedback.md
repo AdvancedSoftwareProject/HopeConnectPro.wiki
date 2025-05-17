@@ -11,15 +11,15 @@ The `donor feedback` module allows donors to rate and review organizations once 
   - Detect **entities** (e.g. keywords or names)
 *  All feedback is saved in the `donor_feedback` table.
 
-** Role-Based Permissions**
+## 🔐 Role-Based Permissions
 ![Screenshot 2025-05-18 012338](https://github.com/user-attachments/assets/3c5583b6-0639-4710-8d57-2c5e0c7d8b1f)
 
 **Permissions are enforced via middleware:** `verifyToken` + `checkPermission`.
 
-** API Endpoints**
+## 🌐 API Endpoints
 ![Screenshot 2025-05-17 232802](https://github.com/user-attachments/assets/ab976343-c176-435d-a9fd-6c6a527f7213)
 
-**Sentiment Analysis Integration**
+## 🧠 Sentiment Analysis Integration
 
 
 When a donor submits a review with text (`review_content`), the system calls:
@@ -39,7 +39,7 @@ This triggers the Google Cloud Natural Language API, which returns:
 }
 ```
 
-**Example Request**
+## 📌 Example Request
 POST /api/donor-feedback
 ```json
 
@@ -51,7 +51,7 @@ POST /api/donor-feedback
 }
 ```
 
-**Response**
+## 📥 Response
 ```json
 {
   "message": "Feedback created successfully",
@@ -73,7 +73,7 @@ POST /api/donor-feedback
 
 ```
 
-**Benefits**
+## ✅ Benefits
 * Promotes accountability and transparency
 
 * Enhances organizations by using real feedback
