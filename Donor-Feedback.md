@@ -14,7 +14,7 @@ The `donor feedback` module allows donors to rate and review organizations once 
 ** Role-Based Permissions**
 ![Screenshot 2025-05-17 232421](https://github.com/user-attachments/assets/02d44caa-ee5a-4652-ae92-f4507bbf0659)
 
-`**Permissions are enforced via middleware: `verifyToken` + `checkPermission`.**`
+**Permissions are enforced via middleware:** `verifyToken` + `checkPermission`.
 
 ** API Endpoints**
 ![Screenshot 2025-05-17 232802](https://github.com/user-attachments/assets/ab976343-c176-435d-a9fd-6c6a527f7213)
@@ -53,6 +53,7 @@ POST /api/donor-feedback
     "sentiment": "Positive"
   }
 }
+
 
 **Benefits**
 * Promotes accountability and transparency
