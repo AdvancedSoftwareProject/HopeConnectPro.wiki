@@ -36,6 +36,33 @@ Users who assist organizations by participating in events, helping with campaign
 
 - **Receive Credentials** 📨: Email and password.  
 - **User Lookup** 🔍: Find user by email.  
-- **Password Verification** ✅: Compare the provided password with the stored hashed password using `bcrypt`.  
-- **JWT Token Generation** 🧾: If verified, generate a JWT token containing user ID, email, and role. The token expires after 1 hour.  
-- **Response** 📲: Return user information and JWT token for authenticated access to protected resources.
+- **Password Verification**: Compare the provided password with the stored hashed password using `bcrypt`.  
+- **JWT Token Generation**: If verified, generate a JWT token containing user ID, email, and role. The token expires after 1 hour.  
+- **Response**: Return user information and JWT token for authenticated access to protected resources.
+
+# **Role-based Permissions**
+
+Permissions control what actions each user role can perform. They are centralized in a permissions configuration object, defining capabilities such as:
+Managing users (view, update, delete).
+
+* Creating, viewing, updating, and deleting donations.
+* Access to orphanage and volunteer management.
+* Access to service requests, sponsorships, emergency campaigns, and deliveries.
+* Messaging and report generation.
+* Admin role has full access; other roles have limited permissions based on their responsibilities.
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Permission | Donor | Volunteer | Admin | Organization | Owner
+-- | -- | -- | -- | -- | --
+Can update user | ✔️ | ✔️ | ✔️ | ✔️ | ✔️
+Can delete user | ❌ | ❌ | ✔️ | ❌ | ✔️
+Can create donation | ✔️ | ❌ | ✔️ | ✔️ | ✔️
+Can view orphanage details | ✔️ | ✔️ | ✔️ | ✔️ | ✔️
+Can create organization | ❌ | ❌ | ✔️ | ❌ | ✔️
+... | ... | ... | ... | ... | ...
+
+</body></html><!--EndFragment-->
+</body>
+</html>
