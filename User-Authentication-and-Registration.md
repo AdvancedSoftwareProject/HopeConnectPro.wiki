@@ -39,7 +39,8 @@ Users who assist organizations by participating in events, helping with campaign
 **Donor/Volunteer**: Regular users with permissions limited to their role.
 
 # **Login Process**
-Receive Credentials: Email and password.
+
+_**## Receive Credentials**_: Email and password.
 
 ## _**User Lookup**_: Find user by email.
 
