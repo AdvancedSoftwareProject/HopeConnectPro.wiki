@@ -2,7 +2,7 @@ The `donor feedback` module allows donors to rate and review organizations once 
 
 ![Screenshot 2025-05-17 231842](https://github.com/user-attachments/assets/8d64c3ee-bbcd-49be-ae8e-fc92e653b5f6)
 
- **Features**
+## ✨ Features
 
 * Donors provide an optional **rating (1–5)** and text feedback.
 *  Feedback is optionally associated with a **specific organization**.
