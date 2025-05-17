@@ -44,6 +44,27 @@ The Orphan (Child) Table stores comprehensive information about each child in th
 ##  Purpose 🎯
 The Sponsorship table manages the financial relationship between sponsors and orphans, capturing key details such as the sponsorship ID, start and end dates, orphan ID, sponsor (user) ID, monthly amount, and current status. Each record links a single sponsor to a specific orphan, following a one-to-one relationship model. Important rules include a minimum monthly commitment of $50, the requirement that each orphan can have only one active sponsor at a time.
 
+## Schema Structure  🧩
+![Screenshot 2025-05-17 233011](https://github.com/user-attachments/assets/84d6cbf6-9764-4ab5-a94e-96dc0007dd58)
+![Screenshot 2025-05-17 233030](https://github.com/user-attachments/assets/85bfbcba-c865-4108-aac4-f3f626dc5ad6)
 
+1- Fields Description :
+* id: Unique identifier for each sponsorship record
+* startDate: When the sponsorship begins, used for billing cycles and duration tracking
+* orphanId: References the child being sponsored, creates the relationship
+* userId: References the sponsor (user), links to payment information
+* endDate: Optional date when sponsorship ended, NULL for active sponsorships
+* amount: Monthly financial commitment from the sponsor, minimum $50
+* status: Current state of the sponsorship (Active, Completed, Cancelled)
+* createdAt: When the sponsorship record was created in the system
+* updatedAt: When the sponsorship record was last modified
 
+2- Relationships :
+* Belongs to Orphan: Each sponsorship is associated with exactly one child
+* Belongs to User: Each sponsorship is associated with exactly one sponsor
+* Cascade Deletion: If an user is deleted, their sponsorships are also deleted
 
+3- Business Rules :
+* An orphan can only have one active sponsorship at a time
+* When a sponsorship ends, the endDate is set and status changes to 'Completed'
+* Sponsorship status transitions: Active → Completed or Active → Cancelled
