@@ -40,6 +40,16 @@ Users who assist organizations by participating in events, helping with campaign
 - **JWT Token Generation**: If verified, generate a JWT token containing user ID, email, and role. The token expires after 1 hour.  
 - **Response**: Return user information and JWT token for authenticated access to protected resources.
 
+# **Authentication Features** 🛡️🔐
+
+#### **Password Management**  
+- **Password Hashing** 🔐: All user passwords are hashed using `bcrypt` before storing in the database to prevent plain-text exposure and enhance security.  
+- **Password Complexity Validation**: When changing passwords, the system enforces rules to ensure the new password has at least 6 characters, includes uppercase and lowercase letters, and contains digits to avoid weak passwords.
+
+#### **JWT Token-Based Authentication**  
+- **Token Generation**: JWT tokens are generated to authenticate users and protect API access. The tokens include user information and have expiration times configured in the backend.  
+- **Token Validation**: Tokens are verified for authenticity and expiry before allowing access to protected resources, ensuring security against unauthorized use.
+
 # **Role-based Permissions**
 
 Permissions control what actions each user role can perform. They are centralized in a permissions configuration object, defining capabilities such as:
