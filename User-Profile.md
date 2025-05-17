@@ -39,7 +39,7 @@ The User Profile page allows users to view and update their personal information
 
 ---
 
-## Security and Technical Considerations  🛡️
+# Security and Technical Considerations  🛡️
 
 - Authenticate and authorize user access to profile endpoints  
 - Validate email and phone formats on updates  
