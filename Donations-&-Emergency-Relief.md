@@ -5,22 +5,24 @@ This module handles normal and emergency donation processes. It allows users to 
 
 
 ##  Table Structures
-
 ### 1. `donations`
 
 Stores standard donations made to orphanages.
+
 ![Screenshot 2025-05-18 014919](https://github.com/user-attachments/assets/ce70996f-5fe8-4146-816e-84a253a0f8c2)
 
 
 ### 2. `emergency_campaigns`
 
 Stores emergency relief campaigns that users can support.
+
 ![Screenshot 2025-05-18 015014](https://github.com/user-attachments/assets/8c21e663-72b0-4fd0-b53b-30fb53310f44)
 
 
 ### 3. `emergency_donations`
 
 Tracks individual donations linked to emergency campaigns.
+
 ![Screenshot 2025-05-18 014728](https://github.com/user-attachments/assets/b6b3d45f-e3d3-41cd-b156-7c489d98156d)
 
 
