@@ -38,7 +38,7 @@ The Orphan (Child) Table stores comprehensive information about each child in th
 * Profile images must follow privacy and security guidelines
 
 ## API Endpoints 📘
-* Create Orphan : 
+##  Create Orphan : 
 Route: POST /orphans
 Purpose 📤 : Allows authorized users to create a new orphan record in the system by providing the required personal information and optional details.
 Request Parameters:
