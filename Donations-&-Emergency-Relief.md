@@ -68,3 +68,10 @@ POST /donations
   "transactionId": "PAY123456ABC"
 }
 ```
+## ✅ Key Features
+
+*  Tracks regular donations and urgent donations with status updates.
+*  Automatically confirms payments on money donations.
+*  Binds donations to campaigns and orphanages.
+*  Exports campaign data to Google Sheets.
+*  Uses permissions with middleware and role-based access.
