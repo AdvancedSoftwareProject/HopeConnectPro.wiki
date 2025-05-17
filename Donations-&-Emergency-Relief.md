@@ -118,7 +118,7 @@ Logs individual donations linked to emergency campaigns.
 
 ---
 
-## 📤 Example Request
+## 🛠️ Example Request
 
 ```json
 POST /donations
