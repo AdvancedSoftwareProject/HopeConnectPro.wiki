@@ -13,11 +13,35 @@ The Orphan (Child) Table stores comprehensive information about each child in th
 ## Schema Structure  🧩
 ![Screenshot 2025-05-17 231755](https://github.com/user-attachments/assets/ee71ba74-31c5-485c-a37f-161fa57ed94d) ![Screenshot 2025-05-17 231810](https://github.com/user-attachments/assets/30ffb75b-c277-41ca-ba96-d6aeb80c9630)
 
+1- Fields Description :
+* id: Unique identifier for each orphan record
+* full_name: The child's complete name, required for identification
+* date_of_birth: Used for age calculation and demographic reporting
+* gender: Important for demographic reporting and appropriate placement
+* orphanage_id: Links the child to their current orphanage, can be NULL if not currently in an orphanage
+* education_status: Tracks the child's educational progress, including current grade level, school name, academic achievements
+* health_condition: Documents any medical conditions, treatments, or special needs
+* update_content: Contains the latest information about the child's progress, used for sponsor updates
+* image_url: Stores the path to the child's profile picture, important for sponsor connection
+* created_at: Timestamp for record creation, useful for tracking when the child entered the system
+
+2- Relationships :
+* Belongs to Orphanage: Each child is associated with one orphanage, which provides their housing and care
+* Has many Sponsorships: A child can have multiple sponsorship records over time, though only one active at once
+* Indirectly related to Users: Through sponsorships, children are connected to sponsors (users)
+
+3- Business Rules :
+* Each orphan must have basic identification (name, DOB, gender)
+* A child can only have one active sponsorship at a time
+* When a child leaves the system (adoption, aging out), their record is preserved for historical purposes
+* Education and health information should be updated regularly
+* Profile images must follow privacy and security guidelines
 
 
 
+# Sponsorship 🤝
 
-Sponsorship 🤝
+##  Purpose 🎯
 The Sponsorship table manages the financial relationship between sponsors and orphans, capturing key details such as the sponsorship ID, start and end dates, orphan ID, sponsor (user) ID, monthly amount, and current status. Each record links a single sponsor to a specific orphan, following a one-to-one relationship model. Important rules include a minimum monthly commitment of $50, the requirement that each orphan can have only one active sponsor at a time.
 
 
