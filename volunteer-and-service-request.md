@@ -247,5 +247,5 @@ The volunteer coordination system integrates with other parts of the platform:
 * Orphanages can rate volunteer services
 * Volunteers can provide feedback on their experience
 
-# Summery 
+# Summery 💡 
 This comprehensive integration ensures that volunteer coordination is seamlessly incorporated into the overall orphanage management system, providing a holistic approach to supporting children's needs through both financial and service contributions.
