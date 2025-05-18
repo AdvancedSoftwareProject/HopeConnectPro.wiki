@@ -33,12 +33,14 @@ HopeConnect provides a centralized platform for managing donations, sponsorships
 3- User Feedback and Sentiment Analysis 💬📊 :  The User Feedback and Sentiment Analysis feature collects and processes stakeholder input to drive system improvements.  This creates a continuous improvement loop that enhances user satisfaction and system effectiveness based on direct stakeholder input.
 
 4- External APIs 📍🗺️📩:
-* QuickChart API : we used it specifically for generating external revenue charts . This integration provides a lightweight alternative to the more resource-intensive chartjs-node-canvas for certain visualization needs. 
-* Axios : we used it for making HTTP requests to external APIs.  This promise-based HTTP client simplifies API interactions with its clean syntax for GET/POST requests and built-in response handling, enabling your application to seamlessly integrate external data sources and services.
-* Google Maps API : we used it in OpenCage Geocoding API to convert orphanage addresses into latitude and longitude coordinates. These coordinates are stored in the orphanage records during creation and are essential for displaying orphanage locations on maps, enabling distance-based searches, and supporting the location-based features of your application. 
-* Easy Payment with Stripe : we used it to enable secure processing of donations and sponsorship payment.The system verifies transaction status, validates payment amounts, and creates payment intents for new transactions, providing a reliable payment infrastructure for all financial transactions in your application.
-* SMTP Email Sending API: This API is used to send emails from the platform. It enables communication with users, such as sending notifications, rental confirmations, and updates about their transactions.
-* Sentiment Analysis API : The Sentiment Analysis API integration leverages Google Cloud Natural Language API to analyze donor feedback and extract valuable insights. 
+*** QuickChart API :** we used it specifically for generating external revenue charts . This integration provides a lightweight alternative to the more resource-intensive chartjs-node-canvas for certain visualization needs. 
+*** Axios :** we used it for making HTTP requests to external APIs.  This promise-based HTTP client simplifies API interactions with its clean syntax for GET/POST requests and built-in response handling, enabling your application to seamlessly integrate external data sources and services.
+*** Google Maps API :** we used it in OpenCage Geocoding API to convert orphanage addresses into latitude and longitude coordinates. These coordinates are stored in the orphanage records during creation and are essential for displaying orphanage locations on maps, enabling distance-based searches, and supporting the location-based features of your application. 
+ [📍 These are images showing an orphanage on the map](https://drive.google.com/drive/folders/13NxelSBN6wZkckB6b6_lR6jvMjXCjrIu?usp=sharing)
+
+*** Easy Payment with Stripe :** we used it to enable secure processing of donations and sponsorship payment.The system verifies transaction status, validates payment amounts, and creates payment intents for new transactions, providing a reliable payment infrastructure for all financial transactions in your application.
+*** SMTP Email Sending API:** This API is used to send emails from the platform. It enables communication with users, such as sending notifications, rental confirmations, and updates about their transactions.
+*** Sentiment Analysis API :** The Sentiment Analysis API integration leverages Google Cloud Natural Language API to analyze donor feedback and extract valuable insights. 
 
 ## Project Archetecture 🏗️🧱 
 The HopeConnect project follows a modular architecture, ensuring scalability and maintainability. The main components include:
