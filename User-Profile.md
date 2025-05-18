@@ -35,7 +35,10 @@ The User Profile page allows users to view and update their personal information
 - Secure password reset via email confirmation:
   - Send password reset link to user’s registered email  
   - User clicks the link and sets a new password  
-  - Verify identity before updating the password  
+  - Verify identity before updating the password   
+
+Click [here](https://drive.google.com/file/d/1K1A43UTr6TWeufS2XG-wVw6Mrp02ccnJ/view?usp=sharing) to watch a tutorial video on how to reset your password.
+
 
 ## 4. Profile Picture (Avatar)  
 - Enable users to upload and update their profile photo  
