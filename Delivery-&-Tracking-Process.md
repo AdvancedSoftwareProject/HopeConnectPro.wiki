@@ -34,7 +34,7 @@ To assign responsible users (volunteers/staff) to perform pickup and delivery ta
 ---
 ## 🗺️ Live Export to Google Sheets
 
-1. Admin can export the **latest delivery status** per `delivery_id` to Google Sheets using a protected route: GET /api/tracking-updates/external/export-sheet
+1. Admin can export the **latest delivery status** per `delivery_id` to Google Sheets using a protected route: `GET /api/tracking-updates/external/export-sheet`
 2. Useful for:
 - Logistics team reports
 - Transparency with donors and partner organizations
