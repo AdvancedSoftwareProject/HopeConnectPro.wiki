@@ -39,6 +39,9 @@ To assign responsible users (volunteers/staff) to perform pickup and delivery ta
 - Logistics team reports
 - Transparency with donors and partner organizations
 
+### 📄 View Live Tracking Sheet:
+[🟢 Open Google Sheet](https://docs.google.com/spreadsheets/d/1P-fdNyiFwKJpMRT1QbZu619scg-dI6IHDYkM27gV9Oc/edit?gid=0#gid=0)  
+*This sheet contains the latest tracking status of all deliveries in real time.*
 ---
 ## ✅ Completion of Delivery
 
@@ -62,6 +65,3 @@ To assign responsible users (volunteers/staff) to perform pickup and delivery ta
 
 The delivery module ensures a secure and transparent journey for every donation — from warehouse to recipient — enabling donors and organizations to trust the process and measure impact.
 
-### 📄 View Live Tracking Sheet:
-[🟢 Open Google Sheet](https://docs.google.com/spreadsheets/d/1P-fdNyiFwKJpMRT1QbZu619scg-dI6IHDYkM27gV9Oc/edit?gid=0#gid=0)  
-*This sheet contains the latest tracking status of all deliveries in real time.*
