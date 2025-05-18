@@ -24,26 +24,66 @@ The Volunteer table stores information about individuals who have registered to 
 
 
 ## Volunteer Fields Description 📝 
-{| class="wikitable"
-! Endpoint                          !! Method !! Description                 !! Permission Required
-|-
-| /volunteers                      || GET    || Get all volunteers          || canViewVolunteers
-|-
-| /volunteers/:id                  || GET    || Get volunteer by ID         || canViewVolunteers
-|-
-| /volunteers                     || POST   || Create new volunteer        || canCreateVolunteer
-|-
-| /volunteers/:id                 || PUT    || Update volunteer details    || canUpdateVolunteer
-|-
-| /volunteers/:id                 || DELETE || Delete a volunteer          || canDeleteVolunteer
-|-
-| /volunteers/user/:userId        || GET    || Get volunteer by user ID    || canViewVolunteerByUserId
-|-
-| /volunteers/:id/availability    || PUT    || Update volunteer availability || canUpdateVolunteerAvailability
-|-
-| /volunteers/:id/skills          || PUT    || Update volunteer skills     || canUpdateVolunteerSkills
-|}
-
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Endpoint</th>
+      <th>Method</th>
+      <th>Description</th>
+      <th>Permission Required</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>/volunteers</td>
+      <td>GET</td>
+      <td>Get all volunteers</td>
+      <td>canViewVolunteers</td>
+    </tr>
+    <tr>
+      <td>/volunteers/:id</td>
+      <td>GET</td>
+      <td>Get volunteer by ID</td>
+      <td>canViewVolunteers</td>
+    </tr>
+    <tr>
+      <td>/volunteers</td>
+      <td>POST</td>
+      <td>Create new volunteer</td>
+      <td>canCreateVolunteer</td>
+    </tr>
+    <tr>
+      <td>/volunteers/:id</td>
+      <td>PUT</td>
+      <td>Update volunteer details</td>
+      <td>canUpdateVolunteer</td>
+    </tr>
+    <tr>
+      <td>/volunteers/:id</td>
+      <td>DELETE</td>
+      <td>Delete a volunteer</td>
+      <td>canDeleteVolunteer</td>
+    </tr>
+    <tr>
+      <td>/volunteers/user/:userId</td>
+      <td>GET</td>
+      <td>Get volunteer by user ID</td>
+      <td>canViewVolunteerByUserId</td>
+    </tr>
+    <tr>
+      <td>/volunteers/:id/availability</td>
+      <td>PUT</td>
+      <td>Update volunteer availability</td>
+      <td>canUpdateVolunteerAvailability</td>
+    </tr>
+    <tr>
+      <td>/volunteers/:id/skills</td>
+      <td>PUT</td>
+      <td>Update volunteer skills</td>
+      <td>canUpdateVolunteerSkills</td>
+    </tr>
+  </tbody>
+</table>
 
 
 ## Volunteer Relationships 🔗
