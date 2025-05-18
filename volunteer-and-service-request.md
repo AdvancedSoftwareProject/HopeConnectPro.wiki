@@ -25,7 +25,7 @@ The Volunteer table stores information about individuals who have registered to 
 
 ## Volunteer Fields Description 📝 
 {| class="wikitable"
-! Endpoint                          || Method || Description                 || Permission Required
+! Endpoint                          !! Method !! Description                 !! Permission Required
 |-
 | /volunteers                      || GET    || Get all volunteers          || canViewVolunteers
 |-
