@@ -25,23 +25,23 @@ The Volunteer table stores information about individuals who have registered to 
 
 ## Volunteer Fields Description 📝 
 {| class="wikitable"
-! Endpoint !! Method !! Description !! Permission Required
+! Endpoint                          || Method || Description                 || Permission Required
 |-
-| /volunteers || GET || Get all volunteers || canViewVolunteers
+| /volunteers                      || GET    || Get all volunteers          || canViewVolunteers
 |-
-| /volunteers/:id || GET || Get volunteer by ID || canViewVolunteers
+| /volunteers/:id                  || GET    || Get volunteer by ID         || canViewVolunteers
 |-
-| /volunteers || POST || Create new volunteer || canCreateVolunteer
+| /volunteers                     || POST   || Create new volunteer        || canCreateVolunteer
 |-
-| /volunteers/:id || PUT || Update volunteer details || canUpdateVolunteer
+| /volunteers/:id                 || PUT    || Update volunteer details    || canUpdateVolunteer
 |-
-| /volunteers/:id || DELETE || Delete a volunteer || canDeleteVolunteer
+| /volunteers/:id                 || DELETE || Delete a volunteer          || canDeleteVolunteer
 |-
-| /volunteers/user/:userId || GET || Get volunteer by user ID || canViewVolunteerByUserId
+| /volunteers/user/:userId        || GET    || Get volunteer by user ID    || canViewVolunteerByUserId
 |-
-| /volunteers/:id/availability || PUT || Update volunteer availability || canUpdateVolunteerAvailability
+| /volunteers/:id/availability    || PUT    || Update volunteer availability || canUpdateVolunteerAvailability
 |-
-| /volunteers/:id/skills || PUT || Update volunteer skills || canUpdateVolunteerSkills
+| /volunteers/:id/skills          || PUT    || Update volunteer skills     || canUpdateVolunteerSkills
 |}
 
 
