@@ -24,22 +24,52 @@ The Volunteer table stores information about individuals who have registered to 
 
 
 ## Volunteer Fields Description 📝 
-<html>
-<body>
-<!--StartFragment-->
-Field | Type | Description
--- | -- | --
-id | INTEGER | Primary key, auto-incremented
-userId | INTEGER | Foreign key to users table, identifies the user account associated with this volunteer
-skills | TEXT | Description of the volunteer's skills and expertise areas
-availability | TEXT | Information about when the volunteer is available to provide services
-createdAt | DATE | When the volunteer record was created
-updatedAt | DATE | When the volunteer record was last updated
-orphanageId | INTEGER | Foreign key to orphanages table, can identify a specific orphanage the volunteer is associated with
-
-<!--EndFragment-->
-</body>
-</html>
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>INTEGER</td>
+      <td>Primary key, auto-incremented</td>
+    </tr>
+    <tr>
+      <td>userId</td>
+      <td>INTEGER</td>
+      <td>Foreign key to users table, identifies the user account associated with this volunteer</td>
+    </tr>
+    <tr>
+      <td>skills</td>
+      <td>TEXT</td>
+      <td>Description of the volunteer's skills and expertise areas</td>
+    </tr>
+    <tr>
+      <td>availability</td>
+      <td>TEXT</td>
+      <td>Information about when the volunteer is available to provide services</td>
+    </tr>
+    <tr>
+      <td>createdAt</td>
+      <td>DATE</td>
+      <td>When the volunteer record was created</td>
+    </tr>
+    <tr>
+      <td>updatedAt</td>
+      <td>DATE</td>
+      <td>When the volunteer record was last updated</td>
+    </tr>
+    <tr>
+      <td>orphanageId</td>
+      <td>INTEGER</td>
+      <td>Foreign key to orphanages table, can identify a specific orphanage the volunteer is associated with</td>
+    </tr>
+  </tbody>
+</table>
 
 
 ## Volunteer Relationships 🔗
@@ -133,23 +163,58 @@ The Service Request table stores requests from orphanages for various types of v
 
 ## Service Request Fields Description 📝
 
-<html>
-<body>
-<!--StartFragment-->
-Field | Type | Description
--- | -- | --
-id | INTEGER | Primary key, auto-incremented
-orphanageId | INTEGER | Foreign key to orphanages table, identifies which orphanage made the request
-serviceType | ENUM | Type of service needed: 'Teaching', 'Mentoring', 'Healthcare Assistance', or 'Other'
-description | TEXT | Detailed description of the service needed
-requestDate | DATE | When the service is requested for
-status | ENUM | Current status of the request: 'Pending', 'Matched', 'Completed', or 'Cancelled'
-createdAt | DATE | When the service request was created
-updatedAt | DATE | When the service request was last updated
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>INTEGER</td>
+      <td>Primary key, auto-incremented</td>
+    </tr>
+    <tr>
+      <td>orphanageId</td>
+      <td>INTEGER</td>
+      <td>Foreign key to orphanages table, identifies which orphanage made the request</td>
+    </tr>
+    <tr>
+      <td>serviceType</td>
+      <td>ENUM</td>
+      <td>Type of service needed: 'Teaching', 'Mentoring', 'Healthcare Assistance', or 'Other'</td>
+    </tr>
+    <tr>
+      <td>description</td>
+      <td>TEXT</td>
+      <td>Detailed description of the service needed</td>
+    </tr>
+    <tr>
+      <td>requestDate</td>
+      <td>DATE</td>
+      <td>When the service is requested for</td>
+    </tr>
+    <tr>
+      <td>status</td>
+      <td>ENUM</td>
+      <td>Current status of the request: 'Pending', 'Matched', 'Completed', or 'Cancelled'</td>
+    </tr>
+    <tr>
+      <td>createdAt</td>
+      <td>DATE</td>
+      <td>When the service request was created</td>
+    </tr>
+    <tr>
+      <td>updatedAt</td>
+      <td>DATE</td>
+      <td>When the service request was last updated</td>
+    </tr>
+  </tbody>
+</table>
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 ## Service Request Relationships 🔗
@@ -235,23 +300,58 @@ The Volunteer Match table connects volunteers with service requests, tracking th
 ![Screenshot 2025-05-18 002212](https://github.com/user-attachments/assets/5754817a-e200-47cf-8849-bdc19b29d6e1)
 
 ## Volunteer Match Fields Description 📝
-<html>
-<body>
-<!--StartFragment-->
-Field | Type | Description
--- | -- | --
-id | INTEGER | Primary key, auto-incremented
-volunteer_id | INTEGER | Foreign key to volunteers table
-service_request_id | INTEGER | Foreign key to service_requests table
-match_status | ENUM | Status of the match: 'Pending', 'Accepted', 'Completed', or 'Cancelled'
-match_date | DATE | When the match was created
-service_date | DATE | When the service is scheduled to be performed
-created_at | DATE | When the match record was created
-updated_at | DATE | When the match record was last updated
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>id</td>
+      <td>INTEGER</td>
+      <td>Primary key, auto-incremented</td>
+    </tr>
+    <tr>
+      <td>volunteer_id</td>
+      <td>INTEGER</td>
+      <td>Foreign key to volunteers table</td>
+    </tr>
+    <tr>
+      <td>service_request_id</td>
+      <td>INTEGER</td>
+      <td>Foreign key to service_requests table</td>
+    </tr>
+    <tr>
+      <td>match_status</td>
+      <td>ENUM</td>
+      <td>Status of the match: 'Pending', 'Accepted', 'Completed', or 'Cancelled'</td>
+    </tr>
+    <tr>
+      <td>match_date</td>
+      <td>DATE</td>
+      <td>When the match was created</td>
+    </tr>
+    <tr>
+      <td>service_date</td>
+      <td>DATE</td>
+      <td>When the service is scheduled to be performed</td>
+    </tr>
+    <tr>
+      <td>created_at</td>
+      <td>DATE</td>
+      <td>When the match record was created</td>
+    </tr>
+    <tr>
+      <td>updated_at</td>
+      <td>DATE</td>
+      <td>When the match record was last updated</td>
+    </tr>
+  </tbody>
+</table>
 
-<!--EndFragment-->
-</body>
-</html>
 ## Volunteer Match Relationships 🔗
 * Belongs to: Volunteer (through volunteer_id)
 * Belongs to: Service Request (through service_request_id)
