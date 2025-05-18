@@ -23,4 +23,229 @@ The Volunteer table stores information about individuals who have registered to 
 ![Screenshot 2025-05-18 001139](https://github.com/user-attachments/assets/6526727d-0138-4627-9770-0cba25d2feae)
 
 
+## Volunteer Fields Description 📝 
+<html>
+<body>
+<!--StartFragment-->
+Field | Type | Description
+-- | -- | --
+id | INTEGER | Primary key, auto-incremented
+userId | INTEGER | Foreign key to users table, identifies the user account associated with this volunteer
+skills | TEXT | Description of the volunteer's skills and expertise areas
+availability | TEXT | Information about when the volunteer is available to provide services
+createdAt | DATE | When the volunteer record was created
+updatedAt | DATE | When the volunteer record was last updated
+orphanageId | INTEGER | Foreign key to orphanages table, can identify a specific orphanage the volunteer is associated with
 
+<!--EndFragment-->
+</body>
+</html>
+
+
+## Volunteer Relationships 🔗
+* Belongs to: User (through userId)
+* Belongs to: Orphanage (through orphanageId)
+* Has many: Volunteer Matches (through volunteer_id in the volunteer_matches table)
+
+
+## Volunteer Business Rules ⚙️
+
+* Each volunteer must be associated with a registered user account
+* A user can only register as a volunteer once
+* Skills and availability information should be provided to facilitate matching
+* Volunteers may be associated with a specific orphanage or available to all orphanages
+* When a user account is deleted, their volunteer record is also deleted (CASCADE)
+
+
+## API Endpoints 
+### <html>
+<body>
+<!--StartFragment-->
+Endpoint | Method | Description | Permission Required
+-- | -- | -- | --
+/volunteers | GET | Get all volunteers | canViewVolunteers
+/volunteers/:id | GET | Get volunteer by ID | canViewVolunteers
+/volunteers | POST | Create new volunteer | canCreateVolunteer
+/volunteers/:id | PUT | Update volunteer details | canUpdateVolunteer
+/volunteers/:id | DELETE | Delete a volunteer | canDeleteVolunteer
+/volunteers/user/:userId | GET | Get volunteer by user ID | canViewVolunteerByUserId
+/volunteers/:id/availability | PUT | Update volunteer availability | canUpdateVolunteerAvailability
+/volunteers/:id/skills | PUT | Update volunteer skills | canUpdateVolunteerSkills
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+
+# Service Request Table 🗃️
+The Service Request table stores requests from orphanages for various types of volunteer assistance.
+
+## Service Request Schema Definition 📋 
+
+![Screenshot 2025-05-18 001743](https://github.com/user-attachments/assets/55650550-7b38-469a-a3b2-583e64af3235)
+
+![Screenshot 2025-05-18 001750](https://github.com/user-attachments/assets/dc96aa22-34f9-45aa-950f-caa34f31b988)
+
+
+## Service Request Fields Description 📝
+<html>
+<body>
+<!--StartFragment-->
+Field | Type | Description
+-- | -- | --
+id | INTEGER | Primary key, auto-incremented
+orphanageId | INTEGER | Foreign key to orphanages table, identifies which orphanage made the request
+serviceType | ENUM | Type of service needed: 'Teaching', 'Mentoring', 'Healthcare Assistance', or 'Other'
+description | TEXT | Detailed description of the service needed
+requestDate | DATE | When the service is requested for
+status | ENUM | Current status of the request: 'Pending', 'Matched', 'Completed', or 'Cancelled'
+createdAt | DATE | When the service request was created
+updatedAt | DATE | When the service request was last updated
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+## Service Request Relationships 🔗
+* Belongs to: Orphanage (through orphanageId)
+* Has many: Volunteer Matches (through service_request_id in the volunteer_matches table)
+
+## Service Request Business Rules ⚙️
+* Each service request must be associated with an orphanage
+* Service type and description are required fields
+* New requests are automatically set to 'Pending' status
+* When an orphanage is deleted, all its service requests are also deleted (CASCADE)
+* Service requests can be filtered by type to match with volunteers having relevant skills
+
+## API Endpoints
+### <html>
+<body>
+<!--StartFragment-->
+Endpoint | Method | Description | Permission Required
+-- | -- | -- | --
+/volunteers | GET | Get all volunteers | canViewVolunteers
+/volunteers/:id | GET | Get volunteer by ID | canViewVolunteers
+/volunteers | POST | Create new volunteer | canCreateVolunteer
+/volunteers/:id | PUT | Update volunteer details | canUpdateVolunteer
+/volunteers/:id | DELETE | Delete a volunteer | canDeleteVolunteer
+/volunteers/user/:userId | GET | Get volunteer by user ID | canViewVolunteerByUserId
+/volunteers/:id/availability | PUT | Update volunteer availability | canUpdateVolunteerAvailability
+/volunteers/:id/skills | PUT | Update volunteer skills | canUpdateVolunteerSkills
+
+<!--EndFragment-->
+</body>
+</html>
+
+# Volunteer Match Table 🤝 
+The Volunteer Match table connects volunteers with service requests, tracking the status of these matches.
+
+## Volunteer Match Schema Definition 📋
+![Screenshot 2025-05-18 002204](https://github.com/user-attachments/assets/e1a7fce7-64c3-4083-b2c2-8d514cabea5f)
+
+![Screenshot 2025-05-18 002212](https://github.com/user-attachments/assets/5754817a-e200-47cf-8849-bdc19b29d6e1)
+
+## Volunteer Match Fields Description 📝
+<html>
+<body>
+<!--StartFragment-->
+Field | Type | Description
+-- | -- | --
+id | INTEGER | Primary key, auto-incremented
+volunteer_id | INTEGER | Foreign key to volunteers table
+service_request_id | INTEGER | Foreign key to service_requests table
+match_status | ENUM | Status of the match: 'Pending', 'Accepted', 'Completed', or 'Cancelled'
+match_date | DATE | When the match was created
+service_date | DATE | When the service is scheduled to be performed
+created_at | DATE | When the match record was created
+updated_at | DATE | When the match record was last updated
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Volunteer Match Relationships 🔗
+* Belongs to: Volunteer (through volunteer_id)
+* Belongs to: Service Request (through service_request_id)
+
+## Volunteer Match Business Rules ⚙️
+* Each match connects exactly one volunteer with one service request
+* When a volunteer or service request is deleted, related matches are also deleted (CASCADE)
+* A service request can have multiple potential volunteer matches
+
+## API Endpoints
+### <html>
+<body>
+<!--StartFragment-->
+Endpoint | Method | Description | Permission Required
+-- | -- | -- | --
+/volunteer-matches | GET | Get all volunteer matches | canViewVolunteerMatches
+/volunteer-matches/:id | GET | Get volunteer match by ID | canViewVolunteerMatches
+/volunteer-matches | POST | Create new volunteer match | canCreateVolunteerMatch
+/volunteer-matches/:id | PUT | Update volunteer match | canUpdateVolunteerMatch
+/volunteer-matches/:id | DELETE | Delete a volunteer match | canDeleteVolunteerMatch
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+# Workflows 🔄
+## Volunteer Registration ✍️
+1. User creates an account or logs in to existing account
+2. User navigates to volunteer registration
+3. User provides skills and availability information
+4. System creates a volunteer record associated with the user
+5. Volunteer becomes available for matching with service requests
+## Creating Service Requests ➕
+1.Orphanage staff logs in to the system
+2.Staff navigates to service request creation
+3.Staff selects service type and provides detailed description
+5.Staff submits the request
+6.System creates a new service request with 'Pending' status
+6.Request becomes available for volunteer matching
+## Matching Volunteers with Requests 🔗
+1. System identifies potential matches based on:
+* Volunteer skills and service request type
+* Volunteer availability and request date
+* Volunteer orphanage association (if any)
+2. Administrator or system creates volunteer match records
+3. Volunteers are notified of potential matches
+4. Volunteers can accept or decline matches
+
+# Security and Permissions 🛡️
+1- Volunteer Management:
+* canViewVolunteers: View volunteer profiles
+* canCreateVolunteer: Register as a volunteer
+* canUpdateVolunteer: Update volunteer information
+* canDeleteVolunteer: Remove volunteer records
+2- Service Request Management:
+* canViewServiceRequests: View service requests
+* canCreateServiceRequest: Create new service requests
+* canUpdateServiceRequest: Modify service requests
+* canDeleteServiceRequest: Remove service requests
+3- Volunteer Match Management:
+* canViewVolunteerMatches: View match records
+* canCreateVolunteerMatch: Create new matches
+* canUpdateVolunteerMatch: Update match status
+* canDeleteVolunteerMatch: Remove match records
+3- Role-Based Access:
+* Administrators: All permissions
+* Orphanage Staff: Service request management
+* Volunteers: Limited permissions to their own records
+* Regular Users: View-only access to public information
+
+# Integration with Other System Components 🔗
+The volunteer coordination system integrates with other parts of the platform:
+
+1-User Management:
+* Volunteers are linked to user accounts
+2- Orphanage Management:
+* Orphanages can request volunteer services
+3- Feedback System:
+* Orphanages can rate volunteer services
+* Volunteers can provide feedback on their experience
+
+# Summery 
+This comprehensive integration ensures that volunteer coordination is seamlessly incorporated into the overall orphanage management system, providing a holistic approach to supporting children's needs through both financial and service contributions.
