@@ -436,17 +436,20 @@ The Volunteer Match table connects volunteers with service requests, tracking th
 * canCreateVolunteer: Register as a volunteer
 * canUpdateVolunteer: Update volunteer information
 * canDeleteVolunteer: Remove volunteer records
+
 2- Service Request Management:
 * canViewServiceRequests: View service requests
 * canCreateServiceRequest: Create new service requests
 * canUpdateServiceRequest: Modify service requests
 * canDeleteServiceRequest: Remove service requests
+
 3- Volunteer Match Management:
 * canViewVolunteerMatches: View match records
 * canCreateVolunteerMatch: Create new matches
 * canUpdateVolunteerMatch: Update match status
 * canDeleteVolunteerMatch: Remove match records
-3- Role-Based Access:
+
+4- Role-Based Access:
 * Administrators: All permissions
 * Orphanage Staff: Service request management
 * Volunteers: Limited permissions to their own records
