@@ -62,5 +62,14 @@ A revenue bar chart is generated using external API `QuickChart.io`, based on to
 - Partnerships
 - Emergency Campaigns
 
-![Revenue Chart](https://drive.google.com/file/d/1Cs62hH6TPRUmHnSZX8RzygyTNx9Kxjt1/view?usp=sharing)  
+![Revenue Chart](https://drive.google.com/uc?export=view&id=1Cs62hH6TPRUmHnSZX8RzygyTNx9Kxjt1)  
 *Figure: Revenue distribution per source*
+
+---
+
+## Revenue Table Snapshot 📋
+
+The following screenshot shows a sample of the revenue records stored in the database.
+
+![Revenue Table](https://drive.google.com/uc?export=view&id=13F0t1hKgQiifOuk32A64kTUPhdhIFz1z)  
+*Figure: Revenue table view (from database)*
