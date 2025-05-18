@@ -24,7 +24,7 @@ The Volunteer table stores information about individuals who have registered to 
 
 
 ## Volunteer Fields Description 📝 
-<table border="1" cellpadding="5" cellspacing="0">
+### <table border="1" cellpadding="5" cellspacing="0">
   <thead>
     <tr>
       <th>Endpoint</th>
@@ -102,23 +102,67 @@ The Volunteer table stores information about individuals who have registered to 
 
 
 ## API Endpoints 
-### <html>
-<body>
-<!--StartFragment-->
-Endpoint | Method | Description | Permission Required
--- | -- | -- | --
-/volunteers | GET | Get all volunteers | canViewVolunteers
-/volunteers/:id | GET | Get volunteer by ID | canViewVolunteers
-/volunteers | POST | Create new volunteer | canCreateVolunteer
-/volunteers/:id | PUT | Update volunteer details | canUpdateVolunteer
-/volunteers/:id | DELETE | Delete a volunteer | canDeleteVolunteer
-/volunteers/user/:userId | GET | Get volunteer by user ID | canViewVolunteerByUserId
-/volunteers/:id/availability | PUT | Update volunteer availability | canUpdateVolunteerAvailability
-/volunteers/:id/skills | PUT | Update volunteer skills | canUpdateVolunteerSkills
+### <table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Endpoint</th>
+      <th>Method</th>
+      <th>Description</th>
+      <th>Permission Required</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>/service-requests</td>
+      <td>GET</td>
+      <td>Get all service requests</td>
+      <td>canViewServiceRequests</td>
+    </tr>
+    <tr>
+      <td>/service-requests/:id</td>
+      <td>GET</td>
+      <td>Get service request by ID</td>
+      <td>canViewServiceRequests</td>
+    </tr>
+    <tr>
+      <td>/service-requests/type/:type</td>
+      <td>GET</td>
+      <td>Get service requests by type</td>
+      <td>canViewServiceRequests</td>
+    </tr>
+    <tr>
+      <td>/service-requests</td>
+      <td>POST</td>
+      <td>Create new service request</td>
+      <td>canCreateServiceRequest</td>
+    </tr>
+    <tr>
+      <td>/service-requests/:id</td>
+      <td>PUT</td>
+      <td>Update service request</td>
+      <td>canUpdateServiceRequest</td>
+    </tr>
+    <tr>
+      <td>/service-requests/:id</td>
+      <td>DELETE</td>
+      <td>Delete a service request</td>
+      <td>canDeleteServiceRequest</td>
+    </tr>
+    <tr>
+      <td>/orphanages/:orphanageId/service-requests</td>
+      <td>GET</td>
+      <td>Get orphanage service requests</td>
+      <td>canViewOrphanageServiceRequests</td>
+    </tr>
+    <tr>
+      <td>/service-requests/:id/status</td>
+      <td>PUT</td>
+      <td>Update service request status</td>
+      <td>canUpdateServiceRequestStatus</td>
+    </tr>
+  </tbody>
+</table>
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 
@@ -133,27 +177,49 @@ The Service Request table stores requests from orphanages for various types of v
 
 
 ## Service Request Fields Description 📝
-<html>
-<body>
-{| class="wikitable"
-! Field       !! Type    !! Description
-|-
-| id          || INTEGER || Primary key, auto-incremented
-|-
-| orphanageId || INTEGER || Foreign key to orphanages table, identifies which orphanage made the request
-|-
-| serviceType || ENUM    || Type of service needed: 'Teaching', 'Mentoring', 'Healthcare Assistance', or 'Other'
-|-
-| description || TEXT    || Detailed description of the service needed
-|-
-| requestDate || DATE    || When the service is requested for
-|-
-| status      || ENUM    || Current status of the request: 'Pending', 'Matched', 'Completed', or 'Cancelled'
-|-
-| createdAt   || DATE    || When the service request was created
-|-
-| updatedAt   || DATE    || When the service request was last updated
-|}
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Endpoint</th>
+      <th>Method</th>
+      <th>Description</th>
+      <th>Permission Required</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>/volunteer-matches</td>
+      <td>GET</td>
+      <td>Get all volunteer matches</td>
+      <td>canViewVolunteerMatches</td>
+    </tr>
+    <tr>
+      <td>/volunteer-matches/:id</td>
+      <td>GET</td>
+      <td>Get volunteer match by ID</td>
+      <td>canViewVolunteerMatches</td>
+    </tr>
+    <tr>
+      <td>/volunteer-matches</td>
+      <td>POST</td>
+      <td>Create new volunteer match</td>
+      <td>canCreateVolunteerMatch</td>
+    </tr>
+    <tr>
+      <td>/volunteer-matches/:id</td>
+      <td>PUT</td>
+      <td>Update volunteer match</td>
+      <td>canUpdateVolunteerMatch</td>
+    </tr>
+    <tr>
+      <td>/volunteer-matches/:id</td>
+      <td>DELETE</td>
+      <td>Delete a volunteer match</td>
+      <td>canDeleteVolunteerMatch</td>
+    </tr>
+  </tbody>
+</table>
+
 
 
 
