@@ -29,6 +29,8 @@ Our reporting system provides comprehensive financial and descriptive summaries 
 - Supports efficient report management, including viewing all reports and secure deletion.
 
 This model significantly improves financial and administrative documentation, strengthening trust with stakeholders and donors.
+* This image shows a sample generated PDF report that includes financial charts and detailed orphanage information.  
+[Sample PDF Report](https://drive.google.com/file/d/1h9h9tAs4Tm4UwKZ8O47nwZe5CpfKFayb/view?usp=sharing)
 
 ### **Notification System**📢
 
@@ -44,8 +46,6 @@ Each email notification is stored in a dedicated table, helping admins audit who
 
 This model strengthens the platform’s responsiveness, especially in high-priority scenarios where users need to be informed immediately.
 
-* This image shows a sample generated PDF report that includes financial charts and detailed orphanage information.  
-[Sample PDF Report](https://drive.google.com/file/d/1h9h9tAs4Tm4UwKZ8O47nwZe5CpfKFayb/view?usp=sharing)
 
 * A snapshot of the automated email notification sent to users during emergency campaigns.  
 [Email Notification Example](https://drive.google.com/file/d/1EvUAAOEUMs_WOOtMyaN_yL5fDuvZsZOD/view?usp=sharing)
